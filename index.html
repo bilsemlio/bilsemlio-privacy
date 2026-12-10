@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="BİLSEMLİO Gizlilik Politikası. Çocukların ve ailelerin kişisel verilerinin nasıl işlendiği hakkında bilgi.">
+  <title>Gizlilik Politikası | BİLSEMLİO</title>
+  <style>
+    :root{
+      --navy:#172554;--blue:#3157a4;--sky:#eaf1ff;--ink:#202a3b;
+      --muted:#64748b;--line:#e5eaf2;--paper:#fff;--bg:#f5f7fb;
+      --mint:#e8f6f1;--mint-ink:#17634e;--radius:20px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);
+      font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+    a:hover{color:var(--navy)}
+    .topbar{background:var(--navy);color:#fff}
+    .topbar-inner{max-width:1120px;margin:auto;padding:16px 24px;display:flex;
+      align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+    .brand-mark{width:42px;height:42px;border-radius:13px;background:#fff;color:var(--blue);
+      display:grid;place-items:center;font-weight:900;font-size:19px;letter-spacing:-1px}
+    .brand-name{font-size:19px;font-weight:850;letter-spacing:.04em}
+    .brand-tag{display:block;font-size:11px;color:#cbd5e1;letter-spacing:.08em;font-weight:500}
+    .top-link{color:#dbeafe;font-size:13px;text-decoration:none}
+    .hero{background:linear-gradient(135deg,#172554 0%,#24458c 62%,#3b65b6 100%);
+      color:#fff;padding:62px 24px 88px}
+    .hero-inner{max-width:920px;margin:auto}
+    .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800;color:#bfdbfe}
+    h1{font-size:clamp(34px,5vw,52px);line-height:1.12;letter-spacing:-.04em;margin:14px 0}
+    .hero p{max-width:700px;color:#e2e8f0;font-size:17px;margin:0}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+    .pill{border:1px solid #ffffff38;background:#ffffff12;border-radius:999px;
+      padding:7px 12px;font-size:12px;color:#eff6ff}
+    .layout{max-width:1120px;margin:-42px auto 72px;padding:0 24px;
+      display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start}
+    .side,.content{background:var(--paper);border:1px solid var(--line);
+      border-radius:var(--radius);box-shadow:0 12px 34px #1725540a}
+    .side{padding:22px;position:sticky;top:20px}
+    .side h2{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 12px}
+    .side a{display:block;padding:7px 0;color:#475569;text-decoration:none;font-size:13px}
+    .side a:hover{color:var(--blue)}
+    .content{padding:clamp(24px,4vw,48px)}
+    .notice{background:var(--mint);border:1px solid #cceade;color:var(--mint-ink);
+      border-radius:15px;padding:16px 18px;margin-bottom:30px;font-size:14px}
+    section{scroll-margin-top:24px;padding:0 0 28px;margin:0 0 28px;border-bottom:1px solid var(--line)}
+    section:last-of-type{border:0;margin-bottom:0;padding-bottom:0}
+    h2.section-title{font-size:23px;line-height:1.3;letter-spacing:-.02em;color:var(--navy);margin:0 0 13px}
+    h3{font-size:16px;color:var(--navy);margin:20px 0 7px}
+    p{margin:9px 0}
+    ul{padding-left:22px;margin:10px 0}
+    li{padding:3px 0}
+    .subtle{color:var(--muted);font-size:14px}
+    .data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+    .data-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fcfdff}
+    .data-card strong{display:block;color:var(--navy);margin-bottom:5px}
+    .data-card span{font-size:13px;color:#64748b}
+    .lang-block{border-top:1px solid var(--line);margin-top:38px;padding-top:34px}
+    .lang-label{display:inline-block;border-radius:7px;background:var(--sky);color:var(--blue);
+      font-size:11px;font-weight:800;letter-spacing:.1em;padding:5px 9px;margin-bottom:12px}
+    .contact-box{background:#f7f9fd;border:1px solid var(--line);border-radius:16px;padding:18px}
+    .footer{max-width:1120px;margin:-42px auto 0;padding:0 24px 40px;color:var(--muted);
+      font-size:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:800px){
+      .layout{grid-template-columns:1fr;margin-top:-34px}
+      .side{position:static}
+      .side nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+      .hero{padding:48px 20px 72px}
+      .layout,.footer{padding-left:16px;padding-right:16px}
+    }
+    @media(max-width:520px){
+      .topbar-inner{padding:13px 16px}
+      .top-link{display:none}
+      .data-grid{grid-template-columns:1fr}
+      .content{padding:23px 19px}
+      body{font-size:15px}
+    }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#" aria-label="BİLSEMLİO">
+      <span class="brand-mark">B</span>
+      <span><span class="brand-name">BİLSEMLİO</span><span class="brand-tag">MERAK ET · KEŞFET · ÖĞREN</span></span>
+    </a>
+    <a class="top-link" href="#contact">Gizlilik ve iletişim</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">BİLSEMLİO · YASAL BİLGİLENDİRME</div>
+    <h1>Gizlilik Politikası</h1>
+    <p>Çocukların, ebeveynlerin ve tüm kullanıcılarımızın gizliliğini önemsiyoruz.
+      Bu sayfa, BİLSEMLİO uygulamasını kullanırken hangi bilgilerin işlenebileceğini,
+      bunların hangi amaçlarla kullanıldığını ve tercihlerinizin nasıl yönetilebileceğini açıklar.</p>
+    <div class="meta">
+      <span class="pill">Son güncelleme: 10 Aralık 2026</span>
+      <span class="pill">Türkçe · English</span>
+      <span class="pill">Android</span>
+    </div>
+  </div>
+</div>
+
+<main class="layout">
+  <aside class="side">
+    <h2>Bu sayfada</h2>
+    <nav>
+      <a href="#tr-scope">1. Kapsam</a>
+      <a href="#tr-data">2. İşlenen bilgiler</a>
+      <a href="#tr-use">3. Kullanım amaçları</a>
+      <a href="#tr-sharing">4. Paylaşım</a>
+      <a href="#tr-children">5. Çocukların gizliliği</a>
+      <a href="#tr-storage">6. Saklama ve güvenlik</a>
+      <a href="#tr-rights">7. Haklar ve silme</a>
+      <a href="#tr-subscription">8. Abonelikler</a>
+      <a href="#contact">9. İletişim</a>
+      <a href="#en-policy">English version</a>
+    </nav>
+  </aside>
+
+  <article class="content">
+    <div class="notice">
+      <strong>Ebeveynler ve veliler için:</strong> BİLSEMLİO çocukların eğitim ve sınav hazırlık
+      çalışmalarını desteklemek amacıyla tasarlanmıştır. Çocuğunuzun uygulamayı kullanımı ve
+      kişisel bilgilerinin işlenmesi hakkında sorularınız veya talepleriniz varsa aşağıdaki
+      iletişim bölümünden bize ulaşabilirsiniz.
+    </div>
+
+    <section id="tr-scope">
+      <h2 class="section-title">1. Politikanın kapsamı</h2>
+      <p>Bu Gizlilik Politikası, BİLSEMLİO mobil uygulaması ve uygulamayla bağlantılı çevrim içi
+        hizmetler için geçerlidir. BİLSEMLİO; Matrisler, Parça-Bütün, Dizilim, Yansıma,
+        Kısa Süreli Bellek, Perspektif, Şifreleme ve Deneme Sınavları gibi eğitim içerikleri sunar.</p>
+      <p>Uygulama ücretsiz olarak indirilebilir. Bazı içerikler ücretsiz sunulurken Premium
+        içeriklere erişim, uygulama içinden satın alınabilen abonelikle sağlanır.</p>
+      <p>Bu politika, uygulamanın mevcut ürün ve altyapı tasarımına göre hazırlanmıştır.
+        Kullanılan özellikler veya hizmet sağlayıcılar değişirse politika güncellenebilir.</p>
+    </section>
+
+    <section id="tr-data">
+      <h2 class="section-title">2. İşlenebilecek bilgiler</h2>
+      <p>Uygulamanın özelliklerine bağlı olarak aşağıdaki bilgi kategorileri işlenebilir:</p>
+      <div class="data-grid">
+        <div class="data-card"><strong>Hesap ve profil</strong><span>Uygulama tarafından oluşturulan anonim kullanıcı kimliği; kullanıcı profilinde sağlanırsa görünen ad.</span></div>
+        <div class="data-card"><strong>Abonelik bilgileri</strong><span>Premium erişiminin doğrulanması için gerekli ürün, abonelik durumu ve işlemle ilişkili tanımlayıcılar.</span></div>
+        <div class="data-card"><strong>Uygulama ve cihaz bilgileri</strong><span>Hizmetin çalışması, güvenliği ve uyumluluğu için teknik istek ve uygulama/cihaz bilgileri.</span></div>
+        <div class="data-card"><strong>Öğrenme ve kullanım bilgileri</strong><span>Kitapçıkların ve eğitim içeriklerinin indirilmesi/kullanılması ile soru çözme sürecinde cihazda tutulan ilerleme bilgileri.</span></div>
+      </div>
+      <h3>Anonim kullanıcı hesabı</h3>
+      <p>BİLSEMLİO, uygulamanın temel işlevlerini sunmak için anonim bir kullanıcı hesabı ve buna bağlı benzersiz kullanıcı kimliği kullanabilir.
+        Bu kimlik, kullanıcı oturumunu ve Premium erişim yetkisini ilişkilendirmek için kullanılır.
+        Uygulamada görünen ad girilmesi isteğe bağlı bir profil bilgisi olabilir.</p>
+      <h3>Öğrenme verileri</h3>
+      <p>Soru yanıtları ve çalışma ilerlemesi gibi öğrenme verileri uygulamanın yerel veritabanında,
+        cihaz üzerinde tutulabilir. Bu verilerin üretim sunucularına gönderildiği varsayılmamalıdır;
+        uygulama sürümüne ve ilgili özelliğin çalışma biçimine göre değişiklik gösterebilir.</p>
+    </section>
+
+    <section id="tr-use">
+      <h2 class="section-title">3. Bilgileri hangi amaçlarla kullanıyoruz?</h2>
+      <ul>
+        <li>Uygulamanın ve eğitim içeriklerinin çalışmasını sağlamak.</li>
+        <li>Kullanıcı oturumunu ve profilini yönetmek.</li>
+        <li>Ücretsiz ve Premium içerik erişimini kontrol etmek.</li>
+        <li>Satın alma ve abonelik durumunu doğrulamak ve güncel tutmak.</li>
+        <li>İçerikleri indirmek, sunmak ve uygulama performansını sürdürmek.</li>
+        <li>Hizmetin güvenliğini, bütünlüğünü ve kötüye kullanıma karşı korunmasını desteklemek.</li>
+        <li>Kullanıcı veya ebeveyn taleplerini yanıtlamak ve yasal yükümlülükleri yerine getirmek.</li>
+      </ul>
+    </section>
+
+    <section id="tr-sharing">
+      <h2 class="section-title">4. Bilgilerin paylaşılması ve hizmet sağlayıcılar</h2>
+      <p>Kişisel bilgileri satmayız. Hizmetin sunulması için gerekli olduğu ölçüde, bilgiler aşağıdaki
+        hizmet sağlayıcı kategorileriyle işlenebilir veya paylaşılabilir:</p>
+      <ul>
+        <li><strong>Supabase:</strong> Kimlik doğrulama, kullanıcı profili ve abonelikle ilişkili sunucu kayıtlarının yönetilmesi.</li>
+        <li><strong>Cloudflare:</strong> Uygulama API altyapısının çalışması ve eğitim içerikleri ile görsellerin dağıtılması/depolanması.</li>
+        <li><strong>RevenueCat:</strong> Uygulama içi satın alma ve abonelik durumunun yönetilmesi/doğrulanması.</li>
+        <li><strong>Google Play:</strong> Uygulamanın dağıtımı, ödeme işlemleri ve Google Play aboneliklerinin yönetilmesi.</li>
+      </ul>
+      <p>Bu sağlayıcılar, kendi hizmetlerinin sunulması ve ilgili sözleşme veya politikalar çerçevesinde
+        veri işleyebilir. Ödeme kartı bilgileri BİLSEMLİO tarafından alınmaz; mağaza ödeme altyapısı
+        üzerinden işlenir.</p>
+      <p>BİLSEMLİO'da reklam gösterimi planlanmamaktadır. Reklam amacıyla kişisel bilgi satışı veya
+        reklam profili oluşturulması bu hizmetin amacı değildir.</p>
+    </section>
+
+    <section id="tr-children">
+      <h2 class="section-title">5. Çocukların gizliliği</h2>
+      <p>BİLSEMLİO çocuklara ve ailelere yönelik eğitim içeriği sunar. Çocukların gizliliğini korumak
+        için yalnızca hizmetin çalışması için gerekli olan bilgi kategorileriyle sınırlı kalmayı hedefleriz.</p>
+      <ul>
+        <li>Çocuklardan reklam hedeflemesi amacıyla bilgi toplamayı amaçlamayız.</li>
+        <li>Çocukların kişisel bilgilerini satmayız.</li>
+        <li>Çocukların kişisel bilgileriyle ilgili talepler ebeveyn veya yasal temsilci tarafından iletilebilir.</li>
+        <li>Uygulamanın kullanımında ebeveynlerin çocuklarına rehberlik etmesini öneririz.</li>
+      </ul>
+      <p>Ebeveyn veya yasal temsilci, çocuğunun bilgilerinin işlenmesiyle ilgili bilgi almak,
+        düzeltme veya silme talebinde bulunmak için İletişim bölümünden bize ulaşabilir.</p>
+    </section>
+
+    <section id="tr-storage">
+      <h2 class="section-title">6. Verilerin saklanması ve güvenliği</h2>
+      <p>Veriler, ilgili amacın gerektirdiği süre boyunca ve uygulanabilir yasal yükümlülükler
+        dikkate alınarak saklanır. Saklama süreleri veri türüne, hesabın durumuna, abonelik
+        kayıtlarına ve yasal gerekliliklere göre değişebilir.</p>
+      <p>Hizmet sağlayıcılarımızın sunduğu erişim kontrolleri ve güvenlik mekanizmalarından
+        yararlanılır. Bununla birlikte internet üzerinden veri aktarımının veya elektronik
+        depolamanın mutlak güvenliği garanti edilemez.</p>
+      <p>Uygulama içeriğinin bir kısmı cihazınıza indirilebilir ve çevrim dışı kullanılabilir.
+        Uygulamayı kaldırmak, cihazda veya sunucu tarafında tutulan tüm kayıtların otomatik
+        olarak silindiği anlamına gelmeyebilir.</p>
+    </section>
+
+    <section id="tr-rights">
+      <h2 class="section-title">7. Kullanıcı ve ebeveyn talepleri</h2>
+      <p>Kullanıcılar veya çocuk kullanıcıların ebeveynleri/yasal temsilcileri, yürürlükteki
+        mevzuatın tanıdığı haklar kapsamında kişisel verilere ilişkin bilgi, düzeltme veya silme
+        talebinde bulunabilir.</p>
+      <p>Talebin doğrulanması ve güvenli biçimde yerine getirilmesi için ek bilgi istenebilir.
+        Bazı kayıtların yasal yükümlülükler, güvenlik veya satın alma/abonelik uyuşmazlıklarının
+        çözümü amacıyla belirli süre tutulması gerekebilir.</p>
+      <p><strong>Talep yöntemi:</strong> Aşağıdaki iletişim adresinden “Gizlilik Talebi” veya
+        “Hesap/Veri Silme Talebi” başlığıyla bize ulaşın. Bu sayfa yayımlanmadan önce geçerli
+        bir destek e-posta adresi eklenmelidir.</p>
+    </section>
+
+    <section id="tr-subscription">
+      <h2 class="section-title">8. Uygulama içi satın almalar ve abonelikler</h2>
+      <p>BİLSEMLİO Premium erişimi, Google Play üzerinden sunulan otomatik yenilenen üç aylık
+        abonelik aracılığıyla sağlanabilir. Satın alma, ödeme, yenileme, iptal ve iade işlemleri
+        ilgili mağazanın kurallarına tabidir.</p>
+      <p>Abonelik durumunun uygulamada gösterilmesi ve Premium erişiminin doğrulanması için
+        RevenueCat ve ilgili mağaza hizmetleri kullanılabilir. Aboneliği yönetmek veya iptal
+        etmek için Google Play hesabınızdaki abonelik ayarlarını kullanın.</p>
+    </section>
+
+    <section id="tr-changes">
+      <h2 class="section-title">9. Bu politikadaki değişiklikler</h2>
+      <p>Uygulama özellikleri, hizmet sağlayıcılar veya yasal gereklilikler değiştiğinde bu politika
+        güncellenebilir. Güncel sürüm bu web sayfasında yayımlanır ve “Son güncelleme” tarihi
+        buna göre değiştirilir.</p>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">10. İletişim</h2>
+      <div class="contact-box">
+        <strong>BİLSEMLİO – Gizlilik ve Veri Talepleri</strong>
+        <p>Gizlilik politikası, kişisel veriler veya ebeveyn talepleri hakkında bizimle iletişime geçebilirsiniz.</p>
+        <p><strong>E-posta:</strong> <span style="color:#a16207">[YAYIN ÖNCESİ DESTEK E-POSTA ADRESİNİZİ EKLEYİN]</span></p>
+      </div>
+    </section>
+
+    <div class="lang-block" id="en-policy">
+      <span class="lang-label">ENGLISH VERSION</span>
+      <h2 class="section-title">Privacy Policy</h2>
+      <p><strong>Last updated: December 10, 2026</strong></p>
+      <p>This Privacy Policy explains how the BİLSEMLİO mobile application and related services
+        may process information when users access educational practice materials, question
+        exercises and mock exams. BİLSEMLİO is designed for children and families.</p>
+
+      <h3>1. Information that may be processed</h3>
+      <ul>
+        <li><strong>Account and profile information:</strong> an automatically generated anonymous user identifier and a display name if the user chooses to provide one.</li>
+        <li><strong>Subscription information:</strong> product, entitlement and subscription status information and identifiers needed to verify Premium access.</li>
+        <li><strong>Technical information:</strong> application, device and request information needed to operate, secure and maintain the service.</li>
+        <li><strong>Learning activity:</strong> downloaded content and learning progress. Some learning data may be stored locally on the user's device.</li>
+      </ul>
+
+      <h3>2. How we use information</h3>
+      <p>Information may be used to operate the application, maintain user sessions and profiles,
+        deliver educational content, manage free and Premium access, verify subscriptions,
+        protect the service and respond to user or parent requests.</p>
+
+      <h3>3. Service providers and sharing</h3>
+      <p>We do not sell personal information. Information may be processed by service providers
+        as needed to operate BİLSEMLİO:</p>
+      <ul>
+        <li><strong>Supabase</strong> for authentication, profiles and server-side subscription records.</li>
+        <li><strong>Cloudflare</strong> for application API infrastructure and delivery/storage of educational content and images.</li>
+        <li><strong>RevenueCat</strong> for in-app purchase and subscription management/verification.</li>
+        <li><strong>Google Play</strong> for app distribution and store billing/subscription services.</li>
+      </ul>
+      <p>Payment card details are handled by the applicable app store payment provider, not collected
+        directly by BİLSEMLİO. Advertising is not planned as part of the BİLSEMLİO service.</p>
+
+      <h3>4. Children's privacy</h3>
+      <p>BİLSEMLİO is intended for children and families. We aim to limit information processing
+        to what is needed to provide the educational service. We do not sell children's personal
+        information or intend to use it for advertising profiling. Parents or legal guardians may
+        contact us with questions or requests concerning a child's information.</p>
+
+      <h3>5. Storage and security</h3>
+      <p>Information is retained for as long as needed for the purposes described in this policy
+        and as required by applicable law. Retention periods may vary by data type and legal or
+        transaction requirements. We use security measures made available by our service providers,
+        but no electronic transmission or storage method can be guaranteed to be completely secure.</p>
+      <p>Some educational content may be downloaded to a device for offline use. Uninstalling the
+        application may not automatically delete all information stored on the device or by service providers.</p>
+
+      <h3>6. Privacy requests and deletion</h3>
+      <p>Users, parents or legal guardians may request information about, correction of, or deletion
+        of personal information, subject to applicable law and verification of the request.
+        Certain records may need to be retained for legal, security, billing or dispute-resolution purposes.
+        Please contact us using the address below and include “Privacy Request” or “Account/Data Deletion Request”
+        in the subject line.</p>
+
+      <h3>7. Subscriptions</h3>
+      <p>BİLSEMLİO Premium may be offered through an automatically renewing three-month subscription
+        purchased through Google Play. Billing, renewals, cancellations and refunds are subject to
+        the applicable store's terms. RevenueCat and the relevant store services may be used to
+        verify and manage subscription status. Manage or cancel a subscription through your Google Play account.</p>
+
+      <h3>8. Changes to this policy</h3>
+      <p>We may update this policy when the application, service providers or legal requirements change.
+        The current version will be published on this page with an updated revision date.</p>
+
+      <h3>9. Contact</h3>
+      <div class="contact-box">
+        <strong>BİLSEMLİO – Privacy and Data Requests</strong>
+        <p>Email: <span style="color:#a16207">[ADD YOUR SUPPORT EMAIL ADDRESS BEFORE PUBLICATION]</span></p>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="footer">
+  <span>© 2026 BİLSEMLİO. Tüm hakları saklıdır.</span>
+  <span>Merak et · Keşfet · Öğren</span>
+</footer>
+</body>
+</html>
